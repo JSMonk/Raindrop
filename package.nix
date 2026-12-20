@@ -26,11 +26,6 @@ let
     libsoup_3
     openssl
     xz
-    gst_all_1.gstreamer
-    gst_all_1.gst-plugins-base
-    gst_all_1.gst-plugins-good
-    gst_all_1.gst-plugins-bad
-    gst_all_1.gst-plugins-ugly
   ];
 
 in
@@ -73,7 +68,7 @@ stdenv.mkDerivation {
     [Desktop Entry]
     Name=Raindrop
     Comment=All-in-one bookmark manager
-    Exec=raindrop
+    Exec=env PAKE_LINUX_WEBKIT_SAFE_MODE=1 raindrop
     Terminal=false
     Type=Application
     Categories=Office;Utility;
